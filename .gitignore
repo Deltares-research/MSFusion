@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Environment / caches
+.venv/
+__pycache__/
+*.pyc
+
+# Large data and generated outputs
+dino/
+cpt/
+work*/
+outputs/
+backup_robust_scaling/
+clustering_figures*/
+newpc/
+pca_demo/
+*.gpkg
+*.parquet
+*.tif
+*.tiff
+*.npy
+*.npz
+*.pptx
